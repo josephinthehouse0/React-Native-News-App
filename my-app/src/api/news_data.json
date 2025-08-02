@@ -1,0 +1,37 @@
+[
+  {
+    "u_id": 0,
+    "author": "Global Desk",
+    "title": "Lyft ditches humans! Self-driving shuttles to battle Uber & Waymo by 2026",
+    "description": "Lyft robotaxi launch 2026 marks a bold move by the ride-sharing giant as it partners with Holon to bring self-driving electric shuttles to U.S. cities. These futuristic vehicles, powered by Mobileye's Level 4 autonomy, are set to hit roads in late 2026—beginn…",
+    "imageUrl": "https://img.etimg.com/thumb/msid-123062714,width-1200,height-630,imgsize-591798,overlay-economictimes/articleshow.jpg"
+  },
+  {
+    "u_id": 1,
+    "author": "The Associated Press",
+    "title": "A jury orders Tesla to pay more than $240 million in Autopilot crash",
+    "description": "A Miami jury decided Tesla was partly responsible for a deadly 2019 crash in Florida involving its Autopilot driver assist technology. The automaker said it will appeal.",
+    "imageUrl":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3402x1914+0+0/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb2%2F0f%2Ff2d716e84cf8b0cc6124193fd7bc%2Fap25214033949187.jpg"
+  },
+  {
+    "u_id": 2,
+    "author": "Jameson Dow",
+    "title": "The Tesla Diner has been open for 12 days and it's going kinda rough so far",
+    "description": "Tesla opened its retro-futuristic “Tesla Diner” last Monday, July 21st. It's a cool concept and the realization of a plan that was first talked about in 2018… but in the 12 days since it opened, it hasn't been all roses so far.",
+    "imageUrl":  "https://i0.wp.com/electrek.co/wp-content/uploads/sites/3/2025/08/tesla-diner-nazi-salute-inflatable.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1"
+  },
+  {
+    "u_id": 3,
+    "author": "Daniel Sparks",
+    "title": "Why Tesla Stock Fell Sharply Friday Morning - Motley Fool",
+    "description": "Shares are down despite Tesla reporting record third-quarter deliveries. Shares of electric-car maker Tesla(NASDAQ:TSLA) fell Friday morning, declining 5% a few minutes into market open.",
+    "imageUrl": "https://g.foolcdn.com/editorial/images/593799/stock-down.jpg"
+  },
+  {
+    "u_id": 4,
+    "author": "Jessica Bursztynsky",
+    "title": "Twilio hits new 52-week high as stock",
+    "description": "Shares of Twilio extended its gains into Friday, reaching a 52-week high, after the company said in a filing that it expects better-than-expected third-quarter revenue.",
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/105737636-1550147305726gettyimages-1034802076rr.jpg?v=1601647142"
+  }
+]
